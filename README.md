@@ -71,15 +71,22 @@ The custom data structures are implemented using arrays and linked nodes without
 
 | Assessment | Result |
 |---|---|
+| Original Test Cases | 46 |
+| Passed Original Test Cases | 46 |
+| Original Test Case Passing Rate | 100% |
 | Automated Test Cases | 13 |
 | Passed Automated Tests | 13 |
 | Failed Automated Tests | 0 |
+| Additional Unique Automated Tests | 5 |
 | Identified Programming Defects | 4 |
 | Resolved Programming Defects | 4 |
 | Defect Resolution Rate | 100% |
+| Persistence Verification | 4 of 4 Verified |
 | Performance Profiling Runs | 3 |
 
-Four persistence-related test cases remain subject to final restart confirmation.
+All 46 original test cases met their expected results under the recorded testing conditions. All four identified programming defects were resolved, and the four persistence-related test cases were verified through application restart procedures.
+
+The automated testing utility successfully passed all 13 tests, including five additional boundary and regression test cases.
 
 ## Algorithmic Complexity
 
@@ -117,8 +124,7 @@ Previously saved records are restored during application startup.
 
 ## Academic Integrity
 
-AI-assisted reference implementations, explanations, debugging guidance, testing utilities, and documentation preparation were used during project development. All materials must be reviewed and verified by the project author in accordance with the course's academic integrity requirements.
-
+AI-assisted reference implementations, explanations, debugging guidance, testing utilities, and documentation preparation were used during project development. All materials must be reviewed and verified by the project team in accordance with the course's academic integrity requirements.
 ## Project Purpose
 
 Developed for academic purposes as a Major Course Output in Data Structures and Algorithms.
