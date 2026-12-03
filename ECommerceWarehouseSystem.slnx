@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ECommerceWarehouseSystem.csproj" />
+  <Project Path="ECommerceWarehouseSystem.Tests/ECommerceWarehouseSystem.Tests.csproj" />
+</Solution>
